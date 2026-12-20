@@ -1,0 +1,6 @@
+{
+  "appId": "id.mhrnki.pjoksmp",
+  "appName": "PJOK Guru SMP",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
